@@ -4,7 +4,7 @@
 
 package:
   name: r-shinymanager
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -13,7 +13,7 @@ source:
   sha256: 74c90ec3e1cc1a668c51dfd7a86b44e6556bdf7005f1054636b88f4bc32dbc78
 
 build:
-  number: 0
+  number: 1
   noarch: generic
 
   rpaths:
